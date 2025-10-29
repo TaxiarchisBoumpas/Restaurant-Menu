@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <title>Ουζερί του Κουτσομύτη</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Arial', sans-serif;
+      text-align: center;
+      color: #fff;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    .bg-wrapper {
+      min-height: 100vh;
+      background-image: url('backmenu2.jpg');
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+      background-color: #3a3a3a; /* fallback */
+    }
+
+    .bg-wrapper::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: -1;
+    }
+
+    header {
+      margin-top: 20px;
+    }
+
+    header img {
+      width: 250px;
+    }
+
+    .menu-title {
+      margin-top: 100px;
+    }
+
+    .menu-title h2 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 48px;
+      color: #f4d4a4;
+      margin-bottom: 60px;
+    }
+
+    .buttons {
+      margin-top: 30px;
+    }
+
+    .buttons a {
+      margin: 10px;
+      display: inline-block;
+    }
+
+    .buttons img {
+      width: 100px;
+      height: 65px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+    }
+
+    .social-icons {
+      margin-top: 40px;
+    }
+
+    .social-icons a {
+      margin: 0 15px;
+    }
+
+    .social-icons img {
+      width: 50px;
+      height: 50px;
+      transition: transform 0.3s;
+    }
+
+    .social-icons img:hover {
+      transform: scale(1.2);
+    }
+
+    #scrollTopBtn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #8B0000;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 5px;
+      display: none;
+      cursor: pointer;
+    }
+
+    #scrollTopBtn:hover {
+      background-color: #B22222;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header {
+        margin-top: 100px;
+      }
+
+      header img {
+        width: 500px;
+      }
+
+      .menu-title {
+        margin-top: 80px;
+      }
+
+      .menu-title h2 {
+        font-size: 42px;
+      }
+
+      .buttons {
+        margin-top: 40px;
+      }
+
+      .buttons img {
+        width: 130px;
+        height: 80px;
+        margin: 12px;
+      }
+
+      .social-icons {
+        margin-top: 60px;
+      }
+
+      .social-icons img {
+        width: 55px;
+        height: 55px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="bg-wrapper">
+    <header>
+      <img src="logo.png" alt="Λογότυπο Ουζερί του Κουτσομήτη">
+    </header>
+
+    <div class="menu-title">
+      <h2>MENU</h2>
+    </div>
+
+    <div class="buttons">
+      <a href="menu-el.pdf" target="_blank">
+        <img src="images.png" alt="Ελληνικά">
+      </a>
+      <a href="menu-en.pdf" target="_blank">
+        <img src="uk-flag.png" alt="English">
+      </a>
+      <a href="menu-tr.pdf" target="_blank">
+        <img src="turk-flag.png" alt="Türkçe">
+      </a>
+    </div>
+
+    <div class="social-icons">
+      <a href="https://www.facebook.com/ouzeri.toukoutsomiti" target="_blank">
+        <img src="facebook-icon.png" alt="Facebook">
+      </a>
+      <a href="https://www.instagram.com/ouzeri.koutsomyti/" target="_blank">
+        <img src="Instagram-icon.png" alt="Instagram">
+      </a>
+    </div>
+
+    <button id="scrollTopBtn" onclick="scrollToTop()">Πάνω</button>
+  </div>
+
+  <script>
+    window.onscroll = function() {
+      const btn = document.getElementById("scrollTopBtn");
+      btn.style.display = (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) ? "block" : "none";
+    };
+
+    function scrollToTop() {
+      document.body.scrollTop = 0;
+      document.documentElement.scrollTop = 0;
+    }
+  </script>
+</body>
+</html>
